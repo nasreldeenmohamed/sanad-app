@@ -1,18 +1,189 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sanad – Family Support for Seniors</title>
+    <meta name="description" content="Sanad – Family support app for seniors. سند – تطبيق دعم العائلة لكبار السن. Simple peace of mind: SOS, check-in, call family, medication reminders.">
+    <title>Sanad – سند | Family Support for Seniors</title>
     <style>
-        body { font-family: system-ui, sans-serif; max-width: 42em; margin: 2em auto; padding: 0 1em; line-height: 1.5; color: #333; }
-        h1 { font-size: 1.5rem; }
-        a { color: #1976d2; }
+        :root {
+            --bg: #faf9f7;
+            --card: #ffffff;
+            --text: #1a1a1a;
+            --text-muted: #5c5c5c;
+            --accent: #2e7d32;
+            --accent-light: #e8f5e9;
+            --border: #e0e0e0;
+            --radius: 16px;
+            --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            --font-ar: 'Segoe UI', 'Arabic UI Display', Tahoma, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: var(--font-sans);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 3rem;
+        }
+        header {
+            text-align: center;
+            padding: 2.5rem 0 2rem;
+        }
+        .logo {
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            display: block;
+            margin: 0 auto 1rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .app-name {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin: 0 0 0.25rem;
+            letter-spacing: -0.02em;
+        }
+        .tagline {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin: 0;
+            font-weight: 500;
+        }
+        section {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 1.5rem 1.5rem 1.75rem;
+            margin-bottom: 1.25rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+        section h2 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0 0 0.75rem;
+            color: var(--accent);
+        }
+        section p {
+            margin: 0 0 0.5rem;
+            color: var(--text);
+        }
+        section p:last-child { margin-bottom: 0; }
+        section.lang-ar {
+            direction: rtl;
+            text-align: right;
+            font-family: var(--font-ar);
+        }
+        section.lang-ar h2 { font-size: 1.15rem; }
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 0.75rem 0 0;
+        }
+        .features li {
+            padding: 0.4rem 0 0.4rem 1.5rem;
+            position: relative;
+            color: var(--text);
+        }
+        .features li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.65rem;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+        section.lang-ar .features li {
+            padding: 0.4rem 1.5rem 0.4rem 0;
+        }
+        section.lang-ar .features li::before {
+            left: auto;
+            right: 0;
+        }
+        .cta {
+            text-align: center;
+            padding: 2rem 0 1rem;
+        }
+        .cta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: #fff !important;
+            text-decoration: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 2px 8px rgba(46, 125, 50, 0.35);
+            transition: background 0.2s, transform 0.15s;
+        }
+        .cta a:hover { background: #237026; transform: translateY(-1px); }
+        .cta a:active { transform: translateY(0); }
+        .cta-note {
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+        footer a { color: var(--accent); text-decoration: none; }
     </style>
 </head>
 <body>
-    <h1>Sanad</h1>
-    <p>Family support app for seniors. Simple peace of mind for families.</p>
-    <p>Available on <a href="https://play.google.com/store/apps">Google Play</a>.</p>
+    <div class="container">
+        <header>
+            <img src="logo.png" alt="Sanad" class="logo" width="96" height="96">
+            <h1 class="app-name">Sanad · سند</h1>
+            <p class="tagline">Someone always has your back · حد دايمًا في ضهرك</p>
+        </header>
+
+        <section class="lang-ar">
+            <h2>عن التطبيق</h2>
+            <p>سند تطبيق بسيط يساعد كبار السن وعائلاتهم: شعور أن العيلة دائمًا سند ليك، ووسيلة سهلة للأبناء للاطمئنان واستقبال طلبات المساعدة أو الطمأنة بضغطة زر.</p>
+            <ul class="features">
+                <li>زر «محتاج مساعدة» (SOS) لطلب المساعدة فورًا</li>
+                <li>زر «أنا بخير» لطمأنة العيلة</li>
+                <li>اتصال بالعيلة بضغطة واحدة</li>
+                <li>تذكير بالأدوية وتذكير الطمأنة</li>
+                <li>ودجت على الشاشة الرئيسية للطوارئ</li>
+                <li>عربي وإنجليزي، وواجهة كبيرة وواضحة</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>About the app</h2>
+            <p>Sanad is a simple app that helps seniors and their families feel connected: someone always has your back, and family can check in and receive help or reassurance with one tap.</p>
+            <ul class="features">
+                <li>“I need help” (SOS) button for instant assistance</li>
+                <li>“I’m OK” button to reassure family</li>
+                <li>Call family with one tap</li>
+                <li>Medication reminders and check-in reminders</li>
+                <li>Home screen widget for quick access in emergencies</li>
+                <li>Arabic and English, with large, clear interface</li>
+            </ul>
+        </section>
+
+        <div class="cta">
+            <a href="https://play.google.com/store/apps/details?id=com.optimizeappz.sanad" rel="noopener">Get on Google Play · احصل عليه من Google Play</a>
+            <p class="cta-note">Available on Android · متوفر على أندرويد</p>
+        </div>
+
+        <footer>
+            <a href="app-ads.txt">app-ads.txt</a> · AdMob verification
+        </footer>
+    </div>
 </body>
 </html>
