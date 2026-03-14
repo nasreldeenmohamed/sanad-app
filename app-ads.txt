@@ -1,0 +1,4 @@
+# app-ads.txt for Sanad app – AdMob verification
+# See https://support.google.com/admob/answer/9363762
+
+google.com, pub-4053955598639525, DIRECT, f08c47fec0942fa0
